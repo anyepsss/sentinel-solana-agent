@@ -4,6 +4,8 @@ Sentinel is an autonomous agent that watches the long tail of Solana tokens. It 
 
 Built for the Superteam Earn **Long Tail: AI Agents with Coingecko Data** hackathon track.
 
+**Live demo:** https://sentinel-solana-agent-a6vljiucw-coepinks.vercel.app — live anomaly feed, grounded Q&A, token risk reports, and the daily digest.
+
 ## What it does
 
 1. **Autonomous scans** — pulls trending + new Solana pools from CoinGecko onchain data and runs deterministic anomaly rules (volume-vs-reserve spikes, brand-new pools, big movers, thin liquidity, cross-pool price dislocations). Every feed item carries the numbers that triggered it.

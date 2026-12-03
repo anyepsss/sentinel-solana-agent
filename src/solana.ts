@@ -22,6 +22,9 @@ const RPCS = [
   process.env.SOLANA_RPC_URL || "",
   "https://api.mainnet-beta.solana.com",
   "https://solana-rpc.publicnode.com",
+  // OnFinality public tier: rate-limited in bursts but serves
+  // getTokenLargestAccounts when its window allows (probed 2026-12-03).
+  "https://solana.api.onfinality.io/public",
 ].filter(Boolean);
 
 export interface MintFacts {

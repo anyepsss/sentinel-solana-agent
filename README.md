@@ -47,7 +47,7 @@ CoinGecko onchain data is Sentinel's core market-data source — not a decoratio
 
 Access modes:
 
-- **With `COINGECKO_API_KEY`**: requests go to `api.coingecko.com/api/v3/onchain/...` with the key header (`x-cg-demo-api-key`, or `x-cg-pro-api-key` when `COINGECKO_PLAN=pro`).
+- **With `COINGECKO_API_KEY`**: requests go to the CoinGecko Pro API (`pro-api.coingecko.com/api/v3/onchain/...`, `x-cg-pro-api-key` header) — hackathon Analyst keys are Pro keys, so setting the key is enough. `COINGECKO_PLAN=demo` switches to the demo host/header. If a key is ever rejected (401/403), Sentinel falls back to the keyless public API instead of failing.
 - **Without a key**: requests go to the public GeckoTerminal API (`api.geckoterminal.com/api/v2`), CoinGecko's public onchain API serving the same data model. (Keyless `api.coingecko.com` onchain endpoints allow trending/new pools but return 401 for token/search endpoints — verified live 2026-12-02 — so the public API is the reliable keyless path. Adding a key upgrades the same code paths transparently.)
 
 Responses are cached in-memory (2 min) and retried with backoff on 429, keeping usage well inside public rate limits.
@@ -83,7 +83,7 @@ If live APIs are unreachable, the feed falls back to `data/sample-feed.json` —
 
 See `.env.example`. All optional:
 
-- `COINGECKO_API_KEY`, `COINGECKO_PLAN` — upgrade data access to keyed CoinGecko API
+- `COINGECKO_API_KEY` — upgrade data access to the keyed CoinGecko Pro API (`COINGECKO_PLAN=demo` only for demo keys)
 - `GROQ_API_KEY`, `GROQ_MODEL` — enable LLM-phrased answers (validated; template fallback otherwise)
 - `SOLANA_RPC_URL` — preferred RPC endpoint (public failover list used otherwise)
 - `PORT` — local dev port

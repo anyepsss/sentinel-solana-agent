@@ -3,14 +3,18 @@
 // Sentinel's core data source is CoinGecko's onchain (DEX) dataset for Solana:
 // trending pools, new pools, token info, token pools, and pool search.
 //
-// Access strategy (verified live on 2026-12-02):
-//  - With COINGECKO_API_KEY set: api.coingecko.com/api/v3/onchain/... with the
-//    key header (x-cg-demo-api-key, or x-cg-pro-api-key when COINGECKO_PLAN=pro).
+// Access strategy (verified live on 2026-12-02; pro path fixed 2026-12-03):
+//  - With COINGECKO_API_KEY set: CoinGecko Pro API
+//    (pro-api.coingecko.com/api/v3/onchain/...) with the x-cg-pro-api-key
+//    header. Hackathon Analyst keys are Pro keys. Set COINGECKO_PLAN=demo
+//    only for a demo key (api.coingecko.com + x-cg-demo-api-key).
 //  - Without a key: the public GeckoTerminal API (api.geckoterminal.com/api/v2),
 //    CoinGecko's public onchain API, which serves the same data model. The
 //    keyless api.coingecko.com onchain endpoints allow trending/new pools but
 //    return 401 for token/search endpoints, so the public API is the reliable
 //    keyless path. Setting a key upgrades the same code paths transparently.
+//  - If the keyed path answers 401/403 (wrong/expired key), requests fall
+//    back to the keyless public API so a bad key can never break the demo.
 //
 // Responses are cached in-memory to stay well inside public rate limits.
 
@@ -20,17 +24,42 @@ import { cached, num, sleep } from "./util";
 const CG_KEY = process.env.COINGECKO_API_KEY || "";
 const CG_PLAN = (process.env.COINGECKO_PLAN || "").toLowerCase();
 
-function baseUrl(): string {
-  return CG_KEY
-    ? "https://api.coingecko.com/api/v3/onchain"
-    : "https://api.geckoterminal.com/api/v2";
+export interface CgConfig {
+  onchainBase: string;
+  apiBase: string;
+  headerName: string | null;
 }
+
+// Pure config resolver (unit-tested). A key with no explicit plan is treated
+// as a Pro/Analyst key, matching CoinGecko's hackathon access.
+export function resolveCgConfig(key: string, plan: string): CgConfig {
+  if (!key) {
+    return {
+      onchainBase: "https://api.geckoterminal.com/api/v2",
+      apiBase: "https://api.coingecko.com/api/v3",
+      headerName: null,
+    };
+  }
+  if (plan === "demo") {
+    return {
+      onchainBase: "https://api.coingecko.com/api/v3/onchain",
+      apiBase: "https://api.coingecko.com/api/v3",
+      headerName: "x-cg-demo-api-key",
+    };
+  }
+  return {
+    onchainBase: "https://pro-api.coingecko.com/api/v3/onchain",
+    apiBase: "https://pro-api.coingecko.com/api/v3",
+    headerName: "x-cg-pro-api-key",
+  };
+}
+
+const CG = resolveCgConfig(CG_KEY, CG_PLAN);
+const KEYLESS_BASE = "https://api.geckoterminal.com/api/v2";
 
 function headers(): Record<string, string> {
   const h: Record<string, string> = { Accept: "application/json" };
-  if (CG_KEY) {
-    h[CG_PLAN === "pro" ? "x-cg-pro-api-key" : "x-cg-demo-api-key"] = CG_KEY;
-  }
+  if (CG_KEY && CG.headerName) h[CG.headerName] = CG_KEY;
   return h;
 }
 
@@ -38,23 +67,32 @@ export function dataSourceLabel(): string {
   return CG_KEY ? "CoinGecko API (key)" : "CoinGecko onchain (public)";
 }
 
+async function fetchJson(url: string, hdrs: Record<string, string>): Promise<any> {
+  const res = await fetch(url, { headers: hdrs, signal: AbortSignal.timeout(4000) });
+  if (!res.ok) {
+    const err: any = new Error(`CoinGecko ${res.status} for ${url}`);
+    err.status = res.status;
+    throw err;
+  }
+  return res.json();
+}
+
 async function getJson(path: string): Promise<any> {
-  const url = `${baseUrl()}${path}`;
   let lastErr: Error | null = null;
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
-      const res = await fetch(url, {
-        headers: headers(),
-        signal: AbortSignal.timeout(4000),
-      });
-      if (res.status === 429) {
+      return await fetchJson(`${CG.onchainBase}${path}`, headers());
+    } catch (e: any) {
+      lastErr = e as Error;
+      if (e?.status === 429) {
         await sleep(1200 * (attempt + 1));
         continue;
       }
-      if (!res.ok) throw new Error(`CoinGecko ${res.status} for ${path}`);
-      return await res.json();
-    } catch (e) {
-      lastErr = e as Error;
+      // A rejected key must never break the demo: fall back to the keyless
+      // public API (same data model) and serve from there.
+      if (CG_KEY && (e?.status === 401 || e?.status === 403)) {
+        return fetchJson(`${KEYLESS_BASE}${path}`, { Accept: "application/json" });
+      }
       await sleep(500 * (attempt + 1));
     }
   }
@@ -171,9 +209,9 @@ export async function resolveTokenMint(
   const viaCg = await cached(`cgsearch:${q.toLowerCase()}`, 600_000, async () => {
     try {
       const headers: Record<string, string> = { Accept: "application/json" };
-      if (CG_KEY) headers[CG_PLAN === "pro" ? "x-cg-pro-api-key" : "x-cg-demo-api-key"] = CG_KEY;
+      if (CG_KEY && CG.headerName) headers[CG.headerName] = CG_KEY;
       const sres = await fetch(
-        `https://api.coingecko.com/api/v3/search?query=${encodeURIComponent(q)}`,
+        `${CG.apiBase}/search?query=${encodeURIComponent(q)}`,
         { headers, signal: AbortSignal.timeout(4000) }
       );
       if (!sres.ok) return null;
@@ -185,7 +223,7 @@ export async function resolveTokenMint(
       const pick = exact[0] || null;
       if (!pick) return null;
       const cres = await fetch(
-        `https://api.coingecko.com/api/v3/coins/${pick.id}?localization=false&tickers=false&market_data=false&community_data=false&developer_data=false`,
+        `${CG.apiBase}/coins/${pick.id}?localization=false&tickers=false&market_data=false&community_data=false&developer_data=false`,
         { headers, signal: AbortSignal.timeout(4000) }
       );
       if (!cres.ok) return null;

@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert";
 import * as fs from "fs";
 import * as path from "path";
-import { parsePool, parseToken } from "../src/coingecko";
+import { parsePool, parseToken, resolveCgConfig } from "../src/coingecko";
 import { detectAnomalies } from "../src/scan";
 import { extractMint, extractNumbers, validateNumbers } from "../src/qa";
 import { buildDigest } from "../src/digest";
@@ -92,4 +92,23 @@ test("buildDigest renders markdown from a scan", () => {
   const d = buildDigest(scan);
   assert.ok(d.markdown.includes("Sentinel Daily Digest"));
   assert.ok(d.markdown.includes(String(pools.length)));
+});
+
+test("resolveCgConfig: keyless uses public GeckoTerminal", () => {
+  const c = resolveCgConfig("", "");
+  assert.equal(c.onchainBase, "https://api.geckoterminal.com/api/v2");
+  assert.equal(c.headerName, null);
+});
+
+test("resolveCgConfig: key without plan defaults to Pro (Analyst) host+header", () => {
+  const c = resolveCgConfig("CG-TESTKEY", "");
+  assert.equal(c.onchainBase, "https://pro-api.coingecko.com/api/v3/onchain");
+  assert.equal(c.apiBase, "https://pro-api.coingecko.com/api/v3");
+  assert.equal(c.headerName, "x-cg-pro-api-key");
+});
+
+test("resolveCgConfig: explicit demo plan uses demo host+header", () => {
+  const c = resolveCgConfig("CG-TESTKEY", "demo");
+  assert.equal(c.onchainBase, "https://api.coingecko.com/api/v3/onchain");
+  assert.equal(c.headerName, "x-cg-demo-api-key");
 });

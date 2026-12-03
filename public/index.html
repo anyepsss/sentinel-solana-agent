@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sentinel — Solana Long-Tail Market Intelligence</title>
+<style>
+  :root{--bg:#0b0f14;--panel:#121922;--panel2:#0f151e;--line:#1f2a38;--text:#e6edf3;--muted:#8b98a9;--accent:#2dd4bf;--alert:#f87171;--watch:#fbbf24;--info:#60a5fa}
+  *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+  header{padding:28px 20px 8px;max-width:1060px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 4px}h1 .dot{color:var(--accent)}
+  .sub{color:var(--muted);max-width:720px}
+  .badge{display:inline-block;padding:2px 9px;border:1px solid var(--line);border-radius:999px;font-size:12px;color:var(--muted);margin-top:10px}
+  .badge b{color:var(--accent)}
+  main{max-width:1060px;margin:0 auto;padding:16px 20px 60px;display:grid;gap:18px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:820px){.grid{grid-template-columns:1fr}}
+  section{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+  h2{font-size:16px;margin:0 0 10px}
+  .card{background:var(--panel2);border:1px solid var(--line);border-left:3px solid var(--info);border-radius:8px;padding:10px 12px;margin:8px 0}
+  .card.alert{border-left-color:var(--alert)}.card.watch{border-left-color:var(--watch)}
+  .card h3{margin:0 0 4px;font-size:14px}.card p{margin:0;color:var(--muted);font-size:13px}
+  .sev{font-size:11px;font-weight:700;letter-spacing:.06em}.sev.alert{color:var(--alert)}.sev.watch{color:var(--watch)}.sev.info{color:var(--info)}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--muted);word-break:break-all}
+  input,button{font:inherit}input{width:100%;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--text)}
+  button{padding:10px 16px;border-radius:8px;border:0;background:var(--accent);color:#04211c;font-weight:700;cursor:pointer}
+  .row{display:flex;gap:8px}.row input{flex:1}
+  pre{white-space:pre-wrap;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:12px;font-size:13px;max-height:420px;overflow:auto}
+  table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}
+  .score{font-size:30px;font-weight:800}.pos{color:var(--accent)}.neg{color:var(--alert)}
+  .muted{color:var(--muted);font-size:13px}footer{max-width:1060px;margin:0 auto;padding:0 20px 40px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Sentinel<span class="dot">.</span></h1>
+  <p class="sub">An autonomous agent watching Solana's long tail. It scans CoinGecko onchain data for anomalies, answers questions only from verified facts, scores token risk from onchain authorities and liquidity, and publishes a daily digest — no custody, no trading, read-only.</p>
+  <span class="badge" id="mode">loading…</span>
+</header>
+<main>
+  <div class="grid">
+    <section>
+      <h2>Ask Sentinel</h2>
+      <div class="row">
+        <input id="q" placeholder="Is BONK risky? or paste a mint address">
+        <button id="askBtn">Ask</button>
+      </div>
+      <p class="muted">Answers cite live CoinGecko + Solana RPC facts. If the data isn't there, Sentinel says so.</p>
+      <pre id="answer" hidden></pre>
+    </section>
+    <section>
+      <h2>Token risk report</h2>
+      <div class="row">
+        <input id="mint" placeholder="Solana mint address">
+        <button id="riskBtn">Check</button>
+      </div>
+      <div id="riskOut"></div>
+    </section>
+  </div>
+  <section>
+    <h2>Agent feed — latest scan findings</h2>
+    <div id="feed"><p class="muted">Scanning…</p></div>
+  </section>
+  <div class="grid">
+    <section>
+      <h2>Top movers (24h)</h2>
+      <table id="movers"><tbody><tr><td class="muted">Loading…</td></tr></tbody></table>
+    </section>
+    <section>
+      <h2>Daily digest</h2>
+      <pre id="digest">Loading…</pre>
+    </section>
+  </div>
+</main>
+<footer>Data: CoinGecko onchain API (GeckoTerminal) + Solana RPC. Sentinel is market intelligence, not financial advice. Built for the Superteam Earn Long Tail hackathon (AI Agents track).</footer>
+<script>
+const $=id=>document.getElementById(id);
+const usd=n=>n==null?'n/a':(Math.abs(n)>=1e6?'$'+(n/1e6).toFixed(2)+'M':Math.abs(n)>=1e3?'$'+(n/1e3).toFixed(1)+'K':Math.abs(n)>=1?'$'+n.toFixed(2):'$'+Number(n).toPrecision(3));
+const pct=n=>n==null?'n/a':(n>0?'+':'')+n.toFixed(1)+'%';
+async function loadFeed(){
+  try{
+    const r=await fetch('/api/feed');const d=await r.json();
+    $('mode').innerHTML='Mode: <b>'+d.mode+'</b> · '+d.poolsScanned+' pools scanned · '+new Date(d.ts).toLocaleString();
+    $('feed').innerHTML=d.items.length?d.items.slice(0,14).map(i=>
+      '<div class="card '+i.severity+'"><span class="sev '+i.severity+'">'+i.severity.toUpperCase()+'</span><h3>'+i.title+'</h3><p>'+i.detail+'</p><p class="mono">mint '+i.tokenMint+' · pool '+i.poolAddress+'</p></div>').join('')
+      :'<p class="muted">No anomalies in the latest scan.</p>';
+    $('movers').querySelector('tbody').innerHTML=d.movers.map(m=>
+      '<tr><td>'+m.tokenName+'</td><td class="'+(m.change24h>=0?'pos':'neg')+'">'+pct(m.change24h)+'</td><td>'+usd(m.volume24h)+'</td><td>'+usd(m.reserveUsd)+'</td></tr>').join('');
+  }catch(e){$('feed').innerHTML='<p class="muted">Feed unavailable: '+e.message+'</p>'}
+}
+async function loadDigest(){
+  try{const r=await fetch('/api/digest');const d=await r.json();$('digest').textContent=d.markdown;}
+  catch(e){$('digest').textContent='Digest unavailable: '+e.message}
+}
+$('askBtn').onclick=async()=>{
+  const q=$('q').value.trim();if(!q)return;
+  $('answer').hidden=false;$('answer').textContent='Gathering verified facts…';
+  try{const r=await fetch('/api/ask?q='+encodeURIComponent(q));
+  const d=await r.json();$('answer').textContent=d.answer+'\n\n[engine: '+d.engine+' · '+d.ts+']';}
+  catch(e){$('answer').textContent='Error: '+e.message}
+};
+$('riskBtn').onclick=async()=>{
+  const m=$('mint').value.trim();if(!m)return;
+  $('riskOut').innerHTML='<p class="muted">Checking CoinGecko + Solana RPC…</p>';
+  try{const r=await fetch('/api/risk?mint='+encodeURIComponent(m));const d=await r.json();
+  if(d.error)throw new Error(d.error);
+  $('riskOut').innerHTML='<p><span class="score">'+d.score+'</span> / 100 — <b>'+d.verdict+'</b></p>'+
+    d.facts.map(f=>'<p class="muted">• '+f.label+': <b style="color:var(--text)">'+f.value+'</b> ['+f.source+']</p>').join('')+
+    (d.findings.length?'<p><b>Findings</b></p>'+d.findings.map(f=>'<p class="muted">• (+'+f.points+') '+f.text+'</p>').join(''):'<p class="muted">No risk findings triggered.</p>');
+  }catch(e){$('riskOut').innerHTML='<p class="muted">Error: '+e.message+'</p>'}
+};
+loadFeed();loadDigest();
+</script>
+</body>
+</html>

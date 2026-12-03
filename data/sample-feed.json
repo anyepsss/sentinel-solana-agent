@@ -1,0 +1,2010 @@
+{
+  "ts": "2026-12-02T14:56:03.342Z",
+  "mode": "live",
+  "poolsScanned": 60,
+  "items": [
+    {
+      "id": "vol-Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "CLAUDIA: 24h volume is 19.2x pool reserve",
+      "detail": "Volume $11.35M against reserve $590.4K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "tokenMint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "tokenName": "CLAUDIA",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "CLAUDIA / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.0141",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$590.4K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$11.35M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+114.6%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-10-07T01:44:30Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "Warren: 24h volume is 101.2x pool reserve",
+      "detail": "Volume $7.20M against reserve $71.2K on raydium. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "tokenMint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "tokenName": "Warren",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "Warren / BRK.Bx (raydium)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.0208",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$71.2K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$7.20M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+1461.1%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-01T23:17:45Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "move-3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "big_mover",
+      "severity": "alert",
+      "title": "Warren: +1461.1% in 24h",
+      "detail": "Price $0.0208 with $7.20M 24h volume and $71.2K reserve. Moves of this size on long-tail pools often reverse violently — check who holds supply.",
+      "poolAddress": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "tokenMint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "tokenName": "Warren",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "Warren / BRK.Bx (raydium)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.0208",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$71.2K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$7.20M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+1461.1%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-01T23:17:45Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "STONK: 24h volume is 16.0x pool reserve",
+      "detail": "Volume $7.53M against reserve $471.0K on meteora. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "tokenMint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "tokenName": "STONK",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "STONK / SOL (meteora)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.0484",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$471.0K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$7.53M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+25.4%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-08-12T10:51:40Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "BUFFETT: 24h volume is 304.5x pool reserve",
+      "detail": "Volume $5.92M against reserve $19.4K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+      "tokenMint": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+      "tokenName": "BUFFETT",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "BUFFETT / BRK.Bx (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.0000437",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$19.4K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$5.92M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "-53.8%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-01T23:06:18Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "Jellykit: 24h volume is 54.2x pool reserve",
+      "detail": "Volume $3.80M against reserve $70.2K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "tokenMint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+      "tokenName": "Jellykit",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "Jellykit / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.000724",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$70.2K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$3.80M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+2375.9%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-02T07:46:35Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "move-uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "big_mover",
+      "severity": "alert",
+      "title": "Jellykit: +2375.9% in 24h",
+      "detail": "Price $0.000724 with $3.80M 24h volume and $70.2K reserve. Moves of this size on long-tail pools often reverse violently — check who holds supply.",
+      "poolAddress": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "tokenMint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+      "tokenName": "Jellykit",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "Jellykit / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.000724",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$70.2K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$3.80M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+2375.9%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-02T07:46:35Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "JOB: 24h volume is 8.9x pool reserve",
+      "detail": "Volume $2.08M against reserve $234.6K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "tokenMint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+      "tokenName": "JOB",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "JOB / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.00409",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$234.6K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$2.08M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+12.3%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-10-27T19:13:28Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "Bonk: 24h volume is 14.1x pool reserve",
+      "detail": "Volume $2.85M against reserve $202.1K on meteora. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+      "tokenMint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "tokenName": "Bonk",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "Bonk / USDC (meteora)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.00000218",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$202.1K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$2.85M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+0.8%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-05-01T01:08:20Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "INFINITE: 24h volume is 40.0x pool reserve",
+      "detail": "Volume $1.22M against reserve $30.4K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+      "tokenMint": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
+      "tokenName": "INFINITE",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "INFINITE / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.000112",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$30.4K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$1.22M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "-83.2%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-11-30T14:04:26Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "DELIA: 24h volume is 20.6x pool reserve",
+      "detail": "Volume $619.2K against reserve $30.1K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
+      "tokenMint": "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6",
+      "tokenName": "DELIA",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "DELIA / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.000139",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$30.1K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$619.2K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+17.7%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-11-30T16:08:00Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "BRK.Bx: 24h volume is 166.0x pool reserve",
+      "detail": "Volume $11.63M against reserve $70.0K on meteora. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
+      "tokenMint": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+      "tokenName": "BRK.Bx",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "BRK.Bx / SOL (meteora)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$564.88",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$70.0K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$11.63M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "-41.5%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-09-06T19:13:57Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-7jL5GBvYPnYPw9iY2Tg3frr8T9K3r2iURNT64mEfaHhd",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "BAG: 24h volume is 32.7x pool reserve",
+      "detail": "Volume $491.3K against reserve $15.0K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "7jL5GBvYPnYPw9iY2Tg3frr8T9K3r2iURNT64mEfaHhd",
+      "tokenMint": "4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4",
+      "tokenName": "BAG",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "BAG / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.0000427",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$15.0K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$491.3K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "-23.3%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-01T13:02:45Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "STONK: 24h volume is 24.3x pool reserve",
+      "detail": "Volume $4.67M against reserve $192.3K on orca. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "tokenMint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "tokenName": "STONK",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "STONK / USDC (orca)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.0485",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$192.3K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$4.67M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+25.8%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-10-04T05:57:40Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "CatBoy: 24h volume is 16.5x pool reserve",
+      "detail": "Volume $1.80M against reserve $108.9K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+      "tokenMint": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+      "tokenName": "CatBoy",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "CatBoy / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.00212",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$108.9K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$1.80M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+2175.9%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-02T00:18:02Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "move-EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "big_mover",
+      "severity": "alert",
+      "title": "CatBoy: +2175.9% in 24h",
+      "detail": "Price $0.00212 with $1.80M 24h volume and $108.9K reserve. Moves of this size on long-tail pools often reverse violently — check who holds supply.",
+      "poolAddress": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+      "tokenMint": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+      "tokenName": "CatBoy",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "CatBoy / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.00212",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$108.9K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$1.80M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+2175.9%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-02T00:18:02Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "BUFFETTCOIN: 24h volume is 464.6x pool reserve",
+      "detail": "Volume $4.57M against reserve $9.8K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+      "tokenMint": "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump",
+      "tokenName": "BUFFETTCOIN",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "BUFFETTCOIN / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.0000141",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$9.8K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$4.57M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "-49.1%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-01T23:02:30Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "PUMPCHAN: 24h volume is 11.9x pool reserve",
+      "detail": "Volume $616.1K against reserve $51.6K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB",
+      "tokenMint": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
+      "tokenName": "PUMPCHAN",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "PUMPCHAN / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.000436",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$51.6K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$616.1K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "-84.4%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-11-26T01:31:10Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "Bonk: 24h volume is 10.0x pool reserve",
+      "detail": "Volume $2.19M against reserve $218.4K on orca. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+      "tokenMint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "tokenName": "Bonk",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "Bonk / SOL (orca)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.00000219",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$218.4K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$2.19M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+0.8%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-05-01T00:00:04Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "JIMMY: 24h volume is 9.1x pool reserve",
+      "detail": "Volume $411.1K against reserve $45.4K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+      "tokenMint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+      "tokenName": "JIMMY",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "JIMMY / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.000214",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$45.4K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$411.1K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "-60.9%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-11-23T21:11:11Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-H17PjSaj19wEGGVb9FQLnWh35p8YpXFjQhyjB4Jkt62p",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "BUFFETT: 24h volume is 566.3x pool reserve",
+      "detail": "Volume $1.24M against reserve $2.2K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "H17PjSaj19wEGGVb9FQLnWh35p8YpXFjQhyjB4Jkt62p",
+      "tokenMint": "G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump",
+      "tokenName": "BUFFETT",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "BUFFETT / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.00000218",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$2.2K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$1.24M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "-99.2%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-02T01:37:04Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-8EmchvSN2vfDemuPvAvvrEyDdkpkR5QNXdiBPZgiNNKZ",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "WEIRDCORE: 24h volume is 20.3x pool reserve",
+      "detail": "Volume $817.0K against reserve $40.2K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "8EmchvSN2vfDemuPvAvvrEyDdkpkR5QNXdiBPZgiNNKZ",
+      "tokenMint": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump",
+      "tokenName": "WEIRDCORE",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "WEIRDCORE / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.000300",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$40.2K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$817.0K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+257.6%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-01T10:35:37Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-3mxDjdZ1gAe5HziC4dj4UnLdXJ5DBcC9jsSYq55mFyKg",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "DIGS: 24h volume is 10.1x pool reserve",
+      "detail": "Volume $794.5K against reserve $78.9K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "3mxDjdZ1gAe5HziC4dj4UnLdXJ5DBcC9jsSYq55mFyKg",
+      "tokenMint": "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump",
+      "tokenName": "DIGS",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "DIGS / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.000355",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$78.9K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$794.5K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "-1.2%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-10-28T12:32:50Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-B4UdLnvzCrnfRndLdgGTYZjcKTDsaFKB54cmKb2GoSne",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "BRK.Bx: 24h volume is 69.7x pool reserve",
+      "detail": "Volume $3.18M against reserve $45.6K on raydium-clmm. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "B4UdLnvzCrnfRndLdgGTYZjcKTDsaFKB54cmKb2GoSne",
+      "tokenMint": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+      "tokenName": "BRK.Bx",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "BRK.Bx / USDC (raydium-clmm)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$567.67",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$45.6K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$3.18M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "-1.5%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2025-09-11T00:47:43Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-GaE1B1Xt3E3n4po9S9VNRv7MVYmhpoWNHEA7qSm7pNdG",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "alert",
+      "title": "FIONA: 24h volume is 15.5x pool reserve",
+      "detail": "Volume $33.4K against reserve $2.2K on pump-fun. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "GaE1B1Xt3E3n4po9S9VNRv7MVYmhpoWNHEA7qSm7pNdG",
+      "tokenMint": "3mWJe64j2gQM3awK1DXRjk5GwHHAHwdwRmpm5rd3pump",
+      "tokenName": "FIONA",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "FIONA / SOL (pump-fun)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.00000277",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$2.2K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$33.4K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "-17.2%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-02T14:54:24Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "disloc-6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "price_dislocation",
+      "severity": "alert",
+      "title": "TRUMP: price differs 24.9% across pools",
+      "detail": "Same token trades at $0.799–$0.998 across 2 scanned pools. Dislocation this wide signals a stale or manipulated thin pool — the deepest pool (meteora, $3.61M reserve) is the reference price.",
+      "poolAddress": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "tokenMint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "tokenName": "TRUMP",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "TRUMP / USDC (meteora)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.799",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$3.61M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$8.44M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "-9.6%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2025-01-18T06:53:58Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "move-Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "big_mover",
+      "severity": "watch",
+      "title": "CLAUDIA: +114.6% in 24h",
+      "detail": "Price $0.0141 with $11.35M 24h volume and $590.4K reserve. Moves of this size on long-tail pools often reverse violently — check who holds supply.",
+      "poolAddress": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "tokenMint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "tokenName": "CLAUDIA",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "CLAUDIA / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.0141",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$590.4K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$11.35M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+114.6%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-10-07T01:44:30Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "watch",
+      "title": "mihao: 24h volume is 3.0x pool reserve",
+      "detail": "Volume $901.1K against reserve $300.0K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "tokenMint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "tokenName": "mihao",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "mihao / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.00535",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$300.0K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$901.1K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+0.7%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-10-25T16:43:15Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "move-8EmchvSN2vfDemuPvAvvrEyDdkpkR5QNXdiBPZgiNNKZ",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "big_mover",
+      "severity": "watch",
+      "title": "WEIRDCORE: +257.6% in 24h",
+      "detail": "Price $0.000300 with $817.0K 24h volume and $40.2K reserve. Moves of this size on long-tail pools often reverse violently — check who holds supply.",
+      "poolAddress": "8EmchvSN2vfDemuPvAvvrEyDdkpkR5QNXdiBPZgiNNKZ",
+      "tokenMint": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump",
+      "tokenName": "WEIRDCORE",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "WEIRDCORE / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.000300",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$40.2K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$817.0K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+257.6%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-01T10:35:37Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "watch",
+      "title": "FIONA: 24h volume is 3.4x pool reserve",
+      "detail": "Volume $231.6K against reserve $67.5K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "tokenMint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "tokenName": "FIONA",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "FIONA / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.000329",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$67.5K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$231.6K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "-9.0%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-11-19T20:53:29Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "vol-3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "volume_spike",
+      "severity": "watch",
+      "title": "Pois: 24h volume is 4.3x pool reserve",
+      "detail": "Volume $429.4K against reserve $99.6K on pumpswap. Turnover this high vs depth usually means fast money rotating through a thin pool — slippage and exit risk are elevated.",
+      "poolAddress": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+      "tokenMint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+      "tokenName": "Pois",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "Pois / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.00124",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$99.6K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$429.4K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+3.0%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2025-09-25T05:26:21Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "thin-CkNRw6hoXpxrQeP96AyMCGfaL3QDK7K8CTyVFvboJRqt",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "liquidity_thin",
+      "severity": "watch",
+      "title": "charity: FDV is 594x the pool reserve",
+      "detail": "FDV $127.3K rests on only $214.18 of reserve. A single medium sell can move the price hard.",
+      "poolAddress": "CkNRw6hoXpxrQeP96AyMCGfaL3QDK7K8CTyVFvboJRqt",
+      "tokenMint": "8qe7mX3Dt9ZdYe4NrizF9s6bvpVj2CDJ9N9FZGdXpump",
+      "tokenName": "charity",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "charity / SOL (meteora)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.000133",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$214.18",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$72.39",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "-6.6%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-02T14:54:32Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "new-J4rUjFWK4jgX8T1btLBjH4UTwbFBDsMnA7oNGWqZJEUT",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "new_pool",
+      "severity": "watch",
+      "title": "MARSPLUS1: pool created 0.0h ago",
+      "detail": "New meteora-dbc pool with $61.4K reserve and $750.99 24h volume. Fresh pools have no track record — verify mint/freeze authority and holder concentration before trusting the price.",
+      "poolAddress": "J4rUjFWK4jgX8T1btLBjH4UTwbFBDsMnA7oNGWqZJEUT",
+      "tokenMint": "EwRpbBZfbHo7R7dWxJzJpBNEJzkEF7M7RmzFjfNkBHBo",
+      "tokenName": "MARSPLUS1",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "MARSPLUS1 / SOL (meteora-dbc)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.0000666",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$61.4K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$750.99",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+684.1%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-02T14:54:27Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "new-Dnh7XePXsCoSjFwYjykWh5TYpnBg1mHjUYDS3uj9vgVc",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "new_pool",
+      "severity": "watch",
+      "title": "WISHMAS: pool created 0.0h ago",
+      "detail": "New pumpswap pool with $15.6K reserve and $35.0K 24h volume. Fresh pools have no track record — verify mint/freeze authority and holder concentration before trusting the price.",
+      "poolAddress": "Dnh7XePXsCoSjFwYjykWh5TYpnBg1mHjUYDS3uj9vgVc",
+      "tokenMint": "vkGbfUgVHQU1TQ9E1EW8mgwzqsZrm5eNin22RpXCXBR",
+      "tokenName": "WISHMAS",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "WISHMAS / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.00000924",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$15.6K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$35.0K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+17.2%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-02T14:54:04Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "new-3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "new_pool",
+      "severity": "info",
+      "title": "Warren: pool created 15.6h ago",
+      "detail": "New raydium pool with $71.2K reserve and $7.20M 24h volume. Fresh pools have no track record — verify mint/freeze authority and holder concentration before trusting the price.",
+      "poolAddress": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "tokenMint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "tokenName": "Warren",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "Warren / BRK.Bx (raydium)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.0208",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$71.2K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$7.20M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+1461.1%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-01T23:17:45Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "new-HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "new_pool",
+      "severity": "info",
+      "title": "BUFFETT: pool created 15.8h ago",
+      "detail": "New pumpswap pool with $19.4K reserve and $5.92M 24h volume. Fresh pools have no track record — verify mint/freeze authority and holder concentration before trusting the price.",
+      "poolAddress": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+      "tokenMint": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+      "tokenName": "BUFFETT",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "BUFFETT / BRK.Bx (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.0000437",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$19.4K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$5.92M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "-53.8%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-01T23:06:18Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "new-uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "new_pool",
+      "severity": "info",
+      "title": "Jellykit: pool created 7.2h ago",
+      "detail": "New pumpswap pool with $70.2K reserve and $3.80M 24h volume. Fresh pools have no track record — verify mint/freeze authority and holder concentration before trusting the price.",
+      "poolAddress": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "tokenMint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+      "tokenName": "Jellykit",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "Jellykit / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.000724",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$70.2K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$3.80M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+2375.9%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-02T07:46:35Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "new-EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "new_pool",
+      "severity": "info",
+      "title": "CatBoy: pool created 14.6h ago",
+      "detail": "New pumpswap pool with $108.9K reserve and $1.80M 24h volume. Fresh pools have no track record — verify mint/freeze authority and holder concentration before trusting the price.",
+      "poolAddress": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+      "tokenMint": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+      "tokenName": "CatBoy",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "CatBoy / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.00212",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$108.9K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$1.80M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "+2175.9%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-02T00:18:02Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    },
+    {
+      "id": "new-BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+      "ts": "2026-12-02T14:56:03.342Z",
+      "kind": "new_pool",
+      "severity": "info",
+      "title": "BUFFETTCOIN: pool created 15.9h ago",
+      "detail": "New pumpswap pool with $9.8K reserve and $4.57M 24h volume. Fresh pools have no track record — verify mint/freeze authority and holder concentration before trusting the price.",
+      "poolAddress": "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+      "tokenMint": "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump",
+      "tokenName": "BUFFETTCOIN",
+      "facts": [
+        {
+          "label": "Pool",
+          "value": "BUFFETTCOIN / SOL (pumpswap)",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Price (USD)",
+          "value": "$0.0000141",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Reserve (USD)",
+          "value": "$9.8K",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Volume 24h",
+          "value": "$4.57M",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Change 24h",
+          "value": "-49.1%",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-01T23:02:30Z",
+          "source": "CoinGecko onchain (public)",
+          "ts": "2026-12-02T14:56:03.342Z"
+        }
+      ]
+    }
+  ],
+  "movers": [
+    {
+      "tokenMint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+      "tokenName": "Jellykit",
+      "poolAddress": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "priceUsd": 0.0007235016311268168,
+      "change24h": 2375.868,
+      "volume24h": 3802094.92665026,
+      "reserveUsd": 70183.9528
+    },
+    {
+      "tokenMint": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
+      "tokenName": "CatBoy",
+      "poolAddress": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+      "priceUsd": 0.0021195710306772457,
+      "change24h": 2175.908,
+      "volume24h": 1801563.19493631,
+      "reserveUsd": 108884.735
+    },
+    {
+      "tokenMint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "tokenName": "Warren",
+      "poolAddress": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "priceUsd": 0.02084148845472031,
+      "change24h": 1461.106,
+      "volume24h": 7199377.5262416,
+      "reserveUsd": 71155.5029
+    },
+    {
+      "tokenMint": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump",
+      "tokenName": "WEIRDCORE",
+      "poolAddress": "8EmchvSN2vfDemuPvAvvrEyDdkpkR5QNXdiBPZgiNNKZ",
+      "priceUsd": 0.0003002542253007517,
+      "change24h": 257.593,
+      "volume24h": 816981.670970621,
+      "reserveUsd": 40245.8787
+    },
+    {
+      "tokenMint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "tokenName": "CLAUDIA",
+      "poolAddress": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "priceUsd": 0.014119453425678866,
+      "change24h": 114.626,
+      "volume24h": 11350213.0715009,
+      "reserveUsd": 590392.0636
+    },
+    {
+      "tokenMint": "G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump",
+      "tokenName": "BUFFETT",
+      "poolAddress": "H17PjSaj19wEGGVb9FQLnWh35p8YpXFjQhyjB4Jkt62p",
+      "priceUsd": 0.000002182635406095898,
+      "change24h": -99.242,
+      "volume24h": 1244032.45045712,
+      "reserveUsd": 2196.7347
+    },
+    {
+      "tokenMint": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
+      "tokenName": "PUMPCHAN",
+      "poolAddress": "DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB",
+      "priceUsd": 0.00043625693891481703,
+      "change24h": -84.404,
+      "volume24h": 616127.003203651,
+      "reserveUsd": 51628.0918
+    },
+    {
+      "tokenMint": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
+      "tokenName": "INFINITE",
+      "poolAddress": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+      "priceUsd": 0.00011230201778869361,
+      "change24h": -83.242,
+      "volume24h": 1217591.2834905,
+      "reserveUsd": 30441.5352
+    },
+    {
+      "tokenMint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+      "tokenName": "JIMMY",
+      "poolAddress": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+      "priceUsd": 0.00021396122806630944,
+      "change24h": -60.85,
+      "volume24h": 411067.592588121,
+      "reserveUsd": 45365.0656
+    },
+    {
+      "tokenMint": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+      "tokenName": "BUFFETT",
+      "poolAddress": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+      "priceUsd": 0.000043712991348985863,
+      "change24h": -53.762,
+      "volume24h": 5916713.15169912,
+      "reserveUsd": 19433.0209
+    }
+  ]
+}

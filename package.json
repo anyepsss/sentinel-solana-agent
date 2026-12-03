@@ -1,0 +1,25 @@
+{
+  "dependencies": {},
+  "description": "Sentinel \u2014 autonomous Solana long-tail market intelligence agent powered by CoinGecko onchain data",
+  "devDependencies": {
+    "@solana/web3.js": "1.98.4",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "name": "sentinel-solana-agent",
+  "private": true,
+  "scripts": {
+    "ask": "tsc -p tsconfig.json && node dist/src/cli.js ask",
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -p tsconfig.json && node dist/src/server.js",
+    "digest": "tsc -p tsconfig.json && node dist/src/cli.js digest",
+    "risk": "tsc -p tsconfig.json && node dist/src/cli.js risk",
+    "scan": "tsc -p tsconfig.json && node dist/src/cli.js scan",
+    "test": "tsc -p tsconfig.json && node --test \"dist/tests/*.test.js\"",
+    "serve": "node dist/src/server.js"
+  },
+  "version": "0.1.0"
+}

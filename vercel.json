@@ -1,0 +1,1 @@
+{"functions":{"api/*.ts":{"maxDuration":60}},"rewrites":[{"destination":"/index.html","source":"/"}]}

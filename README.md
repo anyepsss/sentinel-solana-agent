@@ -6,6 +6,12 @@ Built for the Superteam Earn **Long Tail: AI Agents with Coingecko Data** hackat
 
 **Live demo:** https://sentinel-solana-agent-a6vljiucw-coepinks.vercel.app — live anomaly feed, grounded Q&A, token risk reports, and the daily digest.
 
+## Screenshots
+
+| Live anomaly feed | Token risk report | Grounded Q&A |
+|---|---|---|
+| ![Agent feed with live anomaly alerts](https://sentinel-solana-agent.vercel.app/screenshots/feed.png) | ![BONK risk report, score 10/100 LOW](https://sentinel-solana-agent.vercel.app/screenshots/risk.png) | ![Grounded answer with cited facts](https://sentinel-solana-agent.vercel.app/screenshots/ask.png) |
+
 ## What it does
 
 1. **Autonomous scans** — pulls trending + new Solana pools from CoinGecko onchain data and runs deterministic anomaly rules (volume-vs-reserve spikes, brand-new pools, big movers, thin liquidity, cross-pool price dislocations). Every feed item carries the numbers that triggered it.
@@ -46,9 +52,9 @@ Access modes:
 
 Responses are cached in-memory (2 min) and retried with backoff on 429, keeping usage well inside public rate limits.
 
-## Solana integration
+## How Solana is used
 
-Read-only JSON-RPC with multi-endpoint failover (zero runtime dependencies, so the serverless bundle stays lean; `@solana/web3.js` v1 is a devDependency used by the test suite to cross-validate address parsing — web3.js v1's rpc-websockets→uuid@14 chain is ESM-only and crashes CommonJS serverless runtimes, verified live):
+Solana is where Sentinel's risk facts come from — market data says what a token trades at, Solana RPC says what it *is*. Read-only JSON-RPC with multi-endpoint failover (zero runtime dependencies, so the serverless bundle stays lean; `@solana/web3.js` v1 is a devDependency used by the test suite to cross-validate address parsing — web3.js v1's rpc-websockets→uuid@14 chain is ESM-only and crashes CommonJS serverless runtimes, verified live):
 
 - `getParsedAccountInfo` — mint authority, freeze authority, decimals, Token-2022 detection
 - `getTokenSupply` — supply for concentration math
